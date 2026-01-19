@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Registration</title>
+
+<style>
+    body {
+        font-family: 'Segoe UI', sans-serif;
+        background: linear-gradient(120deg, #89f7fe, #66a6ff);
+        padding: 30px;
+    }
+
+    .form-box {
+        max-width: 500px;
+        margin: auto;
+        background: white;
+        padding: 25px 30px;
+        border-radius: 16px;
+        box-shadow: 0 15px 40px rgba(0,0,0,0.25);
+    }
+
+    h2 {
+        text-align: center;
+        margin-bottom: 25px;
+        background: linear-gradient(90deg, #ff512f, #f09819);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+
+    label {
+        font-weight: 600;
+        color: #333;
+        margin-top: 14px;
+        display: block;
+    }
+
+    input, select, textarea {
+        width: 100%;
+        padding: 10px;
+        margin-top: 6px;
+        border-radius: 10px;
+        border: 2px solid #ddd;
+        outline: none;
+        font-size: 14px;
+        transition: 0.3s;
+        background: #f9fbff;
+    }
+
+    input:focus, select:focus, textarea:focus {
+        border-color: #ff512f;
+        box-shadow: 0 0 12px rgba(255,81,47,0.4);
+        background: #fff;
+    }
+
+    .gender {
+        display: flex;
+        justify-content: space-around;
+        margin-top: 10px;
+    }
+
+    .gender label {
+        font-weight: 500;
+        color: #444;
+    }
+
+    select[multiple] {
+        height: 90px;
+    }
+
+    textarea {
+        resize: none;
+    }
+
+    button {
+        margin-top: 25px;
+        width: 100%;
+        padding: 12px;
+        font-size: 16px;
+        font-weight: bold;
+        border: none;
+        border-radius: 30px;
+        cursor: pointer;
+        color: white;
+        background: linear-gradient(90deg, #36d1dc, #5b86e5);
+        box-shadow: 0 8px 20px rgba(91,134,229,0.6);
+        transition: 0.3s;
+    }
+
+    button:hover {
+        transform: scale(1.05);
+        background: linear-gradient(90deg, #ff512f, #f09819);
+    }
+</style>
+</head>
+
+<body>
+
+<div class="form-box">
+    <h2>Student Registration</h2>
+
+    <form>
+        <label>Full Name</label>
+        <input type="text" placeholder="Enter your full name">
+
+        <label>Email</label>
+        <input type="email" placeholder="example@gmail.com">
+
+        <label>Mobile Number</label>
+        <input type="tel" placeholder="10-digit mobile number">
+
+        <label>Date of Birth</label>
+        <input type="date">
+
+        <label>Gender</label>
+        <div class="gender">
+            <label><input type="radio" name="gender"> Male</label>
+            <label><input type="radio" name="gender"> Female</label>
+            <label><input type="radio" name="gender"> Other</label>
+        </div>
+
+        <label>Course</label>
+        <select>
+            <option>Select Course</option>
+            <option>B.Tech (CSE)</option>
+            <option>B.Tech (AI & ML)</option>
+            <option>BCA</option>
+            <option>MCA</option>
+        </select>
+
+        <label>Skills</label>
+        <select multiple>
+            <option>C</option>
+            <option>C++</option>
+            <option>Java</option>
+            <option>Python</option>
+            <option>Web Development</option>
+        </select>
+
+        <label>Address</label>
+        <textarea rows="3" placeholder="Enter your address"></textarea>
+
+        <button>Register Now 🎉</button>
+    </form>
+</div>
+
+</body>
+</html>
